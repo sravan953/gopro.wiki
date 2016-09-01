@@ -6,7 +6,7 @@
 
 ## STEP 0 -- PREREQUISITES
 - Download and extract [Android NDK](https://developer.android.com/ndk/downloads/index.html)
-- Download and extract [ffmpeg binaries](https://ffmpeg.org/download.html)
+- Download and extract [FFmpeg binaries](https://ffmpeg.org/download.html)
 
 ## STEP 1 -- SETTING ENVIRONMENT VARIABLES
 We need to add the Android NDK path as an environment variable. Open the Mac Terminal, and:
