@@ -1,13 +1,12 @@
-# FFMPEG -- OBTAINING LIVE PREVIEW
-## OSX/LINUX:
+# FFmpeg LIBRARY
+## FFmpeg ON OSX/LINUX:
 1. Start streaming - `HTTP GET: http://10.5.5.9/gp/gpControl/execute?p1=gpStream&a1=proto_v2&c1=restart`
 2. To get stream:
-`ffmpeg -i udp://10.5.5.9:8554 output.mp4`
+`ffmpeg -i udp://10.5.5.9:8554 <file-name>.mp4`
 
-## ANDROID:
-- Library used is derived from [Ffmpeg-android-java](https://github.com/WritingMinds/ffmpeg-android-java), authored by [hiteshsondhi88](https://github.com/hiteshsondhi88)
-- [Guide](https://github.com/sravan953/gopro/tree/master/FFmpegLibrary/README.md) on compiling ffmpeg yourself; so that you can always use the most up-to-date ffempg binaries in your app.
-
+## FFmpeg ON ANDROID:
+- Library used is derived from [FFmpeg-android-java](https://github.com/WritingMinds/ffmpeg-android-java), authored by [hiteshsondhi88](https://github.com/hiteshsondhi88)
+- [Guide](https://github.com/sravan953/gopro/wiki/Guide-to-building-FFmpeg) on compiling FFmpeg yourself; so that you can always use the most up-to-date FFempg binaries in your app.
 
 ### QUICKSTART ON ADDING FFMPEG-ANDROID-JAVA IN YOUR APP:
 
@@ -28,6 +27,8 @@ ffmpeg.execute(cmd, new FFmpegExecuteResponseHandler() {
 ```
 - To stop:
 `ffmpeg.killRunningProcesses();`
+
+***
 
 # FFPROBE -- OBTAINING STREAM INFO
 
