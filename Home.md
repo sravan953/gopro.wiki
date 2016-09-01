@@ -1,7 +1,7 @@
 # GoPro Gateway | P2PSP
 
 - [Here](https://github.com/sravan953/gopro/wiki/GSoC) is my GSoC documentation on what has been done/what has to be done.
-- [Library](https://github.com/sravan953/gopro/tree/master/FFmpegLibrary) used is derived from [Ffmpeg-android-java](https://github.com/WritingMinds/ffmpeg-android-java) , authored by [hiteshsondhi88](https://github.com/hiteshsondhi88).  
+- [Library](https://github.com/sravan953/gopro/tree/master/FFmpegLibrary)([wiki](https://github.com/sravan953/gopro/wiki/FFmpeg-Library)) used is derived from [Ffmpeg-android-java](https://github.com/WritingMinds/ffmpeg-android-java) , authored by [hiteshsondhi88](https://github.com/hiteshsondhi88).  
 
 ## CONTRIBUTING
 Fork and PR!
@@ -10,7 +10,7 @@ Fork and PR!
 #### ANDROID:
 - Works only on ARMv7/ARMv8a devices
 - Tested on Nexus 6
-- If your device isn't supported, read [this](https://github.com/sravan953/gopro/tree/master/FFmpegLibrary/BUILD_GUIDE) doc about compiling ffmpeg binaries yourself!
+- If your device isn't supported, read [this](https://github.com/sravan953/gopro/wiki/Guide-to-building-FFmpeg) doc about compiling ffmpeg binaries yourself!
 
 #### ACTION CAMS:
 - GoPro Hero 4 Silver (Tested)
